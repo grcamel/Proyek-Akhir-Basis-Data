@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome to Gracey</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f0ecfb 0%, #e6d5f3 100%);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      color: #5D3A9B;
+    }
+
+    .welcome-container {
+      text-align: center;
+      opacity: 0;
+      animation: fadeInOut 6s ease-in-out forwards;
+    }
+
+    .logo {
+      font-size: 5rem;
+      font-weight: 800;
+      margin-bottom: 15px;
+      background: linear-gradient(135deg, #8A6BBE, #5D3A9B);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 4px 12px rgba(138, 107, 190, 0.2);
+    }
+
+    .subtitle {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #5D3A9B;
+    }
+
+    .tagline {
+      font-style: italic;
+      font-size: 1.1rem;
+      opacity: 0.85;
+      color: #6B7280;
+    }
+
+    .flower {
+      font-size: 2.5rem;
+      margin: 20px 0;
+      color: #A78BFA;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes fadeInOut {
+      0% { opacity: 0; transform: translateY(20px); }
+      15% { opacity: 1; transform: translateY(0); }
+      85% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-20px); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="welcome-container">
+    <div class="flower">🌸</div>
+    <div class="logo">Gracey</div>
+    <div class="subtitle">Sistem Penjualan Toko</div>
+    <div class="tagline">SMK Negeri 1 Kota Bengkulu</div>
+    <div class="flower">💜</div>
+  </div>
+
+  <script>
+    // Setelah animasi selesai (6 detik), redirect ke dashboard
+    setTimeout(() => {
+      window.location.href = "dashboard.php";
+    }, 6000);
+  </script>
+</body>
+</html>
